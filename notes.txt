@@ -1,2 +1,0 @@
-python -u "f:\USTP\File Handling\File Handling"
-Hi
