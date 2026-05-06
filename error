@@ -1,0 +1,15 @@
+try:
+    num = int(input("Enter a fooking number: "))
+    result = 100 / num
+
+except ValueError:
+    print("Engg enter a valid integer.")
+except ZeroDivisionError:
+    print("Engg zero cannot be divided.")
+
+else:
+    print(f"LEsgoo! The answer is you are {result} the father")
+
+finally:
+    print("ni gana imolng code dol.")
+    
