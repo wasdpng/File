@@ -84,7 +84,7 @@ def main():
       # then set nato ang is_growing to True 
       snake.is_growing = True
 
-     # Bawal Kaonon ang ikog rule
+     # Bawal Kaonon ang ikog rule diko kabalo unsaon nga sa ui mugawas ang Game Over!
     for segment in snake.body[1:]:
       if snake.body[0] == segment:
         print("Game Over! You bit yourself. ")
